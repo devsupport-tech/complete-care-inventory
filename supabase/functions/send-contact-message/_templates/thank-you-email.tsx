@@ -31,7 +31,7 @@ export const ThankYouEmail = ({ name }: ThankYouEmailProps) => (
           Our team will review your inquiry and get back to you as soon as possible. We typically respond within 24 hours during business days.
         </Text>
         <Text style={text}>
-          If you have any urgent questions or need immediate assistance, please don't hesitate to call us at <Link href="tel:+18326327225" style={link}>(832) 632-7225</Link>.
+          If you have any urgent questions or need immediate assistance, please don't hesitate to call us at <Link href="tel:+12812108178" style={link}>(281) 210-8178</Link>.
         </Text>
         <Text style={text}>
           Thank you for choosing CBRS Group for your contractor support needs.
