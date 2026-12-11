@@ -90,7 +90,7 @@ const handler = async (req: Request): Promise<Response> => {
         To: email,
         Subject: 'Thank you for contacting CBRS Group',
         HtmlBody: thankYouEmailHtml,
-        TextBody: `Dear ${name},\n\nThank you for reaching out to CBRS Group. We have received your message and appreciate you taking the time to contact us.\n\nOur team will review your inquiry and get back to you as soon as possible. We typically respond within 24 hours during business days.\n\nIf you have any urgent questions or need immediate assistance, please don't hesitate to call us at (832) 632-7225.\n\nThank you for choosing CBRS Group for your contractor support needs.\n\nBest regards,\nThe CBRS Group Team`,
+        TextBody: `Dear ${name},\n\nThank you for reaching out to CBRS Group. We have received your message and appreciate you taking the time to contact us.\n\nOur team will review your inquiry and get back to you as soon as possible. We typically respond within 24 hours during business days.\n\nIf you have any urgent questions or need immediate assistance, please don't hesitate to call us at (281) 210-8178.\n\nThank you for choosing CBRS Group for your contractor support needs.\n\nBest regards,\nThe CBRS Group Team`,
         MessageStream: 'outbound'
       }),
     });
