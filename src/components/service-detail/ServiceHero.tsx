@@ -67,11 +67,11 @@ const ServiceHero = ({ title, description, galleryImages }: ServiceHeroProps) =>
               </Link>
             </Button>
             <a 
-              href="tel:+18326080535" 
+              href="tel:+12812108178" 
               className="inline-flex items-center border border-white text-white hover:bg-white/10 font-medium px-6 py-3 rounded-md transition-all"
             >
               <Phone className="w-4 h-4 mr-2" />
-              (832) 608-0535
+              (281) 210-8178
             </a>
             */}
           </div>
