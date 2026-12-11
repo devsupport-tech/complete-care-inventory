@@ -34,10 +34,10 @@ const ServiceSidebar = ({ serviceId, title }: ServiceSidebarProps) => {
             Our team is available to answer any questions about our services and how they can help you.
           </p>
           <a 
-            href="tel:+18326080535" 
+            href="tel:+12812108178" 
             className="inline-flex items-center text-cbrs-blue hover:text-blue-700 font-medium"
           >
-            Call (832) 608-0535
+            Call (281) 210-8178
           </a>
         </div>
         
