@@ -143,10 +143,10 @@ const NewHomepage: React.FC = () => {
     <div className="min-h-screen bg-white">
       {/* Floating Contact Buttons */}
       <div className="fixed right-6 bottom-6 z-50 flex flex-col gap-3">
-        <a href="tel:+18326080535" aria-label="Call us at (832) 608-0535" className="w-14 h-14 bg-[#D4611C] text-white rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center group">
+        <a href="tel:+12812108178" aria-label="Call us at (281) 210-8178" className="w-14 h-14 bg-[#D4611C] text-white rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center group">
           <Phone className="w-6 h-6" />
           <span className="absolute right-16 bg-[#1e3046] text-white px-4 py-2 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap text-sm font-semibold">
-            (832) 608-0535
+            (281) 210-8178
           </span>
         </a>
         <Link to="/consultation" aria-label="Schedule a consultation" className="w-14 h-14 bg-[#1e3046] text-white rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center group">
