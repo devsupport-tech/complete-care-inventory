@@ -55,7 +55,7 @@ export const ProductionConfirmationEmail = ({
         </Text>
         
         <Text style={text}>
-          In the meantime, if you have any urgent questions, please don't hesitate to contact us at <strong>(832) 632-7225</strong>.
+          In the meantime, if you have any urgent questions, please don't hesitate to contact us at <strong>(281) 210-8178</strong>.
         </Text>
         
         <Text style={signature}>
